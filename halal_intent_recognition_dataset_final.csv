@@ -1,0 +1,999 @@
+user_input,intent
+Hi,greeting
+Salam,greeting
+Hai,greeting
+Selamat pagi,greeting
+Selamat siang,greeting
+Hallo,greeting
+pagi,greeting
+siang,greeting
+malam,greeting
+permisi,greeting
+apa kabar,greeting
+helo,greeting
+bro,greeting
+sis,greeting
+assalamualaikum,greeting
+salam kenal,greeting
+hi bot,greeting
+halo bot,greeting
+hai min,greeting
+halo min,greeting
+ada orang?,greeting
+bisa bantu?,greeting
+tes tes,greeting
+cek,greeting
+yoo,greeting
+woi,greeting
+sampurasun,greeting
+selamat sore,greeting
+sore,greeting
+met pagi,greeting
+met siang,greeting
+met sore,greeting
+met malam,greeting
+gimana kabarnya?,greeting
+ada yang bisa bantu?,greeting
+mohon bantuannya,greeting
+hi there,greeting
+yo wassup,greeting
+lagi online?,greeting
+apakah chatbot ini aktif?,greeting
+bisa saya mulai?,greeting
+halo admin,greeting
+hai admin,greeting
+hi admin,greeting
+test,greeting
+permisi min,greeting
+halo semua,greeting
+ada siapa disana?,greeting
+saya mau tanya,greeting
+bisa ngobrol sebentar?,greeting
+rekomendasiin makanan dong,cari_rekomendasi
+kasih tau tempat makan enak,cari_rekomendasi
+mau cari kuliner,cari_rekomendasi
+dimana makan yang enak ya,cari_rekomendasi
+ada saran tempat makan?,cari_rekomendasi
+butuh rekomendasi kuliner,cari_rekomendasi
+minta saran makanan,cari_rekomendasi
+carikan saya tempat makan,cari_rekomendasi
+tunjukin tempat makan halal,cari_rekomendasi
+"saya lapar, enaknya makan apa",cari_rekomendasi
+mau makan apa ya hari ini,cari_rekomendasi
+lagi pengen jajan,cari_rekomendasi
+cariin makanan di sekitar sini,cari_rekomendasi
+apa yang lagi viral?,cari_rekomendasi
+makanan yang harus dicoba,cari_rekomendasi
+kuliner halal yang enak dimana?,cari_rekomendasi
+tempat nongkrong yang asik,cari_rekomendasi
+cariin tempat ngopi,cari_rekomendasi
+mau coba makanan baru,cari_rekomendasi
+makanan khas daerah ini apa?,cari_rekomendasi
+kasih ide makan siang,cari_rekomendasi
+ide makan malam dong,cari_rekomendasi
+rekomendasi sarapan,cari_rekomendasi
+cari makanan pedas,cari_rekomendasi
+mau yang manis-manis,cari_rekomendasi
+ada rekomendasi sate?,cari_rekomendasi
+dimana bakso paling enak?,cari_rekomendasi
+cari nasi goreng yang mantap,cari_rekomendasi
+pengen makan seafood,cari_rekomendasi
+rekomendasiin warteg,cari_rekomendasi
+tunjukkan restoran terdekat,cari_rekomendasi
+mau makan yang murah dan enak,cari_rekomendasi
+kuliner legendaris,cari_rekomendasi
+makanan buat keluarga,cari_rekomendasi
+tempat makan romantis halal,cari_rekomendasi
+cari cafe,cari_rekomendasi
+ada tempat makan baru buka?,cari_rekomendasi
+makanan yang ratingnya bagus,cari_rekomendasi
+kuliner viral di tiktok,cari_rekomendasi
+camilan enak apa ya?,cari_rekomendasi
+kasih rekomendasi dong,cari_rekomendasi
+mau jajan nih,cari_rekomendasi
+makan enak di mana?,cari_rekomendasi
+ada usulan tempat makan?,cari_rekomendasi
+tolong carikan kuliner,cari_rekomendasi
+rekomendasi makanan berat,cari_rekomendasi
+cari yang kuah-kuah,cari_rekomendasi
+lagi pengen yang berkuah,cari_rekomendasi
+makanan ringan yang enak apa?,cari_rekomendasi
+cari jajanan pasar,cari_rekomendasi
+lokasinya dimana?,tanya_lokasi
+alamatnya dimana ya,tanya_lokasi
+itu di jalan apa?,tanya_lokasi
+kasih tau alamat lengkapnya,tanya_lokasi
+gimana cara ke sana?,tanya_lokasi
+share loc dong,tanya_lokasi
+patokannya apa?,tanya_lokasi
+dekat apa ya tempatnya?,tanya_lokasi
+ancer-ancernya dong,tanya_lokasi
+kirim peta lokasinya,tanya_lokasi
+itu di daerah mana?,tanya_lokasi
+jauh gak dari sini?,tanya_lokasi
+ada di mall mana?,tanya_lokasi
+posisinya sebelah mana?,tanya_lokasi
+minta alamatnya,tanya_lokasi
+gmaps nya dong,tanya_lokasi
+petunjuk arah ke sana,tanya_lokasi
+di lantai berapa?,tanya_lokasi
+gedung apa?,tanya_lokasi
+kelurahan apa?,tanya_lokasi
+kecamatannya apa?,tanya_lokasi
+itu di kota mana?,tanya_lokasi
+provinsi apa?,tanya_lokasi
+kode posnya berapa?,tanya_lokasi
+ada cabang lain?,tanya_lokasi
+dimana aja cabangnya?,tanya_lokasi
+paling dekat dari sini dimana?,tanya_lokasi
+bisa dijangkau pakai motor?,tanya_lokasi
+akses mobil gampang?,tanya_lokasi
+parkirnya dimana?,tanya_lokasi
+apakah dekat stasiun?,tanya_lokasi
+dekat terminal gak?,tanya_lokasi
+turun di halte mana?,tanya_lokasi
+kalau dari pusat kota kemana?,tanya_lokasi
+seberapa jauh dari alun-alun?,tanya_lokasi
+daerahnya ramai?,tanya_lokasi
+apakah lokasinya strategis?,tanya_lokasi
+gampang dicari gak tempatnya?,tanya_lokasi
+alamat detailnya,tanya_lokasi
+tempatnya di sebelah mana?,tanya_lokasi
+di mana tempatnya?,tanya_lokasi
+alamat resto itu di mana?,tanya_lokasi
+tempatnya di mana sih?,tanya_lokasi
+kasi tau lokasinya,tanya_lokasi
+share location,tanya_lokasi
+bagaimana rutenya?,tanya_lokasi
+rute tercepat ke sana?,tanya_lokasi
+bisa kasih ancer-ancer?,tanya_lokasi
+menunya apa aja?,tanya_menu
+ada menu apa di sana?,tanya_menu
+jual apa aja?,tanya_menu
+bisa lihat daftar menunya?,tanya_menu
+menu andalannya apa?,tanya_menu
+best seller nya apa?,tanya_menu
+menu favorit di sana?,tanya_menu
+spesialisasinya apa?,tanya_menu
+ada menu buat anak-anak?,tanya_menu
+ada menu vegetarian?,tanya_menu
+minumannya apa aja?,tanya_menu
+ada dessert?,tanya_menu
+makanan penutupnya apa?,tanya_menu
+camilannya apa aja?,tanya_menu
+apa saja yang dijual?,tanya_menu
+kasih liat menunya,tanya_menu
+daftar makanan dan minuman,tanya_menu
+ada menu paket?,tanya_menu
+menu sarapan ada?,tanya_menu
+menu makan siang?,tanya_menu
+kalau makan malam menunya apa?,tanya_menu
+ada menu seasonal?,tanya_menu
+ada promo menu?,tanya_menu
+menu barunya apa?,tanya_menu
+pilihan sambalnya apa aja?,tanya_menu
+ada pilihan nasi?,tanya_menu
+lauknya apa saja?,tanya_menu
+sayurnya apa?,tanya_menu
+sop nya ada apa aja?,tanya_menu
+sate apa yang ada?,tanya_menu
+pilihan bakminya?,tanya_menu
+kopinya apa aja?,tanya_menu
+ada teh?,tanya_menu
+jus nya apa aja?,tanya_menu
+ada es krim?,tanya_menu
+kue nya apa aja?,tanya_menu
+roti yang dijual?,tanya_menu
+menunya halal kan?,tanya_menu
+lihat price list,tanya_menu
+daftar harga menunya dong,tanya_menu
+harganya berapaan?,tanya_menu
+kisaran harganya berapa?,tanya_menu
+menu spesialnya apa?,tanya_menu
+minuman andalannya?,tanya_menu
+ada menu non-kopi?,tanya_menu
+minta daftar menu,tanya_menu
+produknya apa aja?,tanya_menu
+makasih ya,terima_kasih
+thanks,terima_kasih
+makasih infonya,terima_kasih
+terima kasih banyak,terima_kasih
+oke makasih,terima_kasih
+"sip, thx",terima_kasih
+matur nuwun,terima_kasih
+nuhun,terima_kasih
+thank you,terima_kasih
+makasih bantuannya,terima_kasih
+sangat membantu,terima_kasih
+terima kasih atas rekomendasinya,terima_kasih
+"info yang bagus, makasih",terima_kasih
+"oke, noted. thx",terima_kasih
+"siap, makasih",terima_kasih
+makasih banget,terima_kasih
+hatur nuhun,terima_kasih
+suksma,terima_kasih
+terimakasih,terima_kasih
+thanks a lot,terima_kasih
+thx ya min,terima_kasih
+makasih admin,terima_kasih
+appreciated,terima_kasih
+"mantap, makasih",terima_kasih
+"berguna sekali, makasih",terima_kasih
+tq,terima_kasih
+ty,terima_kasih
+tenkyu,terima_kasih
+trims,terima_kasih
+makasi,terima_kasih
+"oke, terima kasih",terima_kasih
+"baik, terima kasih",terima_kasih
+"sudah cukup, terima kasih",terima_kasih
+terima kasih kembali,terima_kasih
+"sama-sama, terima kasih",terima_kasih
+thank you so much,terima_kasih
+thanks for the help,terima_kasih
+kamsahamnida,terima_kasih
+arigato,terima_kasih
+xiexie,terima_kasih
+oke trims,terima_kasih
+makasih banyak ya,terima_kasih
+bantuanmu sangat berarti,terima_kasih
+"keren, makasih",terima_kasih
+"mantap, thanks",terima_kasih
+"sipp, makasih",terima_kasih
+terima kasih atas bantuannya,terima_kasih
+good morning,greeting
+great halal restaurant?,feedback_positive
+can you recommend a halal restaurant? please,cari_rekomendasi
+gluten free halal dish??,dietary_preference
+Is it halal certified?,ask_certificate
+"hey, find halal restaurant nearby",ask_nearby
+Show halal certificate,ask_certificate
+halal food near me please,ask_nearby
+"hey, the food was delicious and halal",feedback_positive
+what time does it open?,ask_opening_hours
+show halal certificate please,ask_certificate
+can you recommend a halal restaurant?,cari_rekomendasi
+Bye,goodbye
+the food was delicious and halal?,feedback_positive
+restaurant opening hours please,ask_opening_hours
+show me halal dishes,tanya_menu
+great halal restaurant?,feedback_positive
+Do you have vegan halal food?,dietary_preference
+"hey, appreciate the recommendation",terima_kasih
+thank you for the help,terima_kasih
+"hey, restaurant opening hours",ask_opening_hours
+"hey, restaurant opening hours",ask_opening_hours
+"hey, goodbye",goodbye
+location of halal restaurant please,tanya_lokasi
+show halal certificate,ask_certificate
+I love the taste,feedback_positive
+the halal food was too salty please,complaint
+See you later,goodbye
+"hey, do they have halal certification?",ask_certificate
+what time does it open? please,ask_opening_hours
+restaurant opening hours?,ask_opening_hours
+"hey, hello",greeting
+where should I eat halal food?,cari_rekomendasi
+is it halal certified? please,ask_certificate
+gluten free halal dish?,dietary_preference
+see you later please,goodbye
+I love the taste,feedback_positive
+Do you have vegan halal food?,dietary_preference
+closest halal place to eat please,ask_nearby
+when do they close?,ask_opening_hours
+hello please,greeting
+how much does it cost??,ask_price
+great halal restaurant?,feedback_positive
+restaurant opening hours please,ask_opening_hours
+"hey, hi",greeting
+where should I eat halal food?,cari_rekomendasi
+any halal food recommendation?,cari_rekomendasi
+I love the taste please,feedback_positive
+any halal food recommendation?,cari_rekomendasi
+do they have halal certification? please,ask_certificate
+good morning please,greeting
+Is it halal certified?,ask_certificate
+What time does it open?,ask_opening_hours
+Show halal certificate,ask_certificate
+the halal food was too salty,complaint
+I love the taste please,feedback_positive
+Do you have vegan halal food?,dietary_preference
+see you later please,goodbye
+"hey, is it halal certified?",ask_certificate
+show halal certificate,ask_certificate
+"hey, bye",goodbye
+when do they close?,ask_opening_hours
+the halal food was too salty please,complaint
+bye?,goodbye
+location of halal restaurant please,tanya_lokasi
+show me halal dishes,tanya_menu
+closest halal place to eat?,ask_nearby
+"hey, gluten free halal dish?",dietary_preference
+"hey, find halal restaurant nearby",ask_nearby
+Where should i eat halal food?,cari_rekomendasi
+thank you for the help,terima_kasih
+What kind of food do they serve?,tanya_menu
+is it expensive??,ask_price
+"hey, what time does it open?",ask_opening_hours
+"hey, suggest me a halal place to eat",cari_rekomendasi
+How much does it cost?,ask_price
+What kind of food do they serve?,tanya_menu
+where should I eat halal food?,cari_rekomendasi
+"hey, show halal certificate",ask_certificate
+Closest halal place to eat,ask_nearby
+great halal restaurant please,feedback_positive
+service was bad,complaint
+"hey, what kind of food do they serve?",tanya_menu
+what's the address? please,tanya_lokasi
+Halal food with low price,ask_price
+appreciate the recommendation,terima_kasih
+"hey, I love the taste",feedback_positive
+"hey, what's the address?",tanya_lokasi
+can you recommend a halal restaurant??,cari_rekomendasi
+what's the address? please,tanya_lokasi
+Do they have halal certification?,ask_certificate
+great halal restaurant?,feedback_positive
+The food was delicious and halal,feedback_positive
+what time does it open? please,ask_opening_hours
+restaurant opening hours?,ask_opening_hours
+closest halal place to eat please,ask_nearby
+is it halal certified??,ask_certificate
+"hey, where should I eat halal food?",cari_rekomendasi
+thank you for the help,terima_kasih
+"hey, what time does it open?",ask_opening_hours
+kapan mereka tutup?,ask_opening_hours
+lokasi restoran halal?,tanya_lokasi
+makanan halal yang murah please,ask_price
+"hey, tampilkan hidangan halal",tanya_menu
+Makasih atas bantuannya,terima_kasih
+"hey, pelayanannya buruk",complaint
+makasih atas bantuannya?,terima_kasih
+halo,greeting
+apa kabar please,greeting
+makanan halal terlalu asin please,complaint
+"saya vegetarian, ada pilihan halal? please",dietary_preference
+"saya vegetarian, ada pilihan halal??",dietary_preference
+"hey, apakah ada sertifikat halal?",ask_certificate
+"hey, apa kabar",greeting
+"hey, makasih atas bantuannya",terima_kasih
+selamat pagi please,greeting
+makanan halal yang murah,ask_price
+Tampilkan hidangan halal,tanya_menu
+kapan mereka tutup? please,ask_opening_hours
+hai please,greeting
+Dadah,goodbye
+"hey, selamat pagi",greeting
+"hey, tempat halal paling dekat",ask_nearby
+apakah mahal? please,ask_price
+dimana restoran itu??,tanya_lokasi
+"saya vegetarian, ada pilihan halal?",dietary_preference
+"hey, lokasi restoran halal",tanya_lokasi
+Ada makanan halal vegan?,dietary_preference
+"saya vegetarian, ada pilihan halal? please",dietary_preference
+kapan mereka tutup?,ask_opening_hours
+apa kabar please,greeting
+Ada makanan halal vegan?,dietary_preference
+Dimana restoran itu?,tanya_lokasi
+berapa harganya?,ask_price
+berapa harganya?,ask_price
+jam berapa buka?,ask_opening_hours
+jam operasional restoran?,ask_opening_hours
+"saya vegetarian, ada pilihan halal?",dietary_preference
+makanan halal yang murah please,ask_price
+Pelayanannya buruk,complaint
+menu apa saja??,tanya_menu
+selamat tinggal?,goodbye
+makanan halal yang murah,ask_price
+Pelayanannya buruk,complaint
+dimana restoran itu? please,tanya_lokasi
+makanan halal yang murah please,ask_price
+Jam operasional restoran,ask_opening_hours
+jam berapa buka? please,ask_opening_hours
+Selamat pagi,greeting
+lokasi restoran halal,tanya_lokasi
+makanan halal terdekat please,ask_nearby
+"hey, tunjukkan sertifikat halal",ask_certificate
+"hey, apa kabar",greeting
+apakah bersertifikat halal??,ask_certificate
+apakah mahal?,ask_price
+"hey, bisa rekomendasi restoran halal?",cari_rekomendasi
+sampai jumpa,goodbye
+Saya suka rasanya,feedback_positive
+jam berapa buka? please,ask_opening_hours
+Cari restoran halal dekat sini,ask_nearby
+halo,greeting
+apakah ada sertifikat halal?,ask_certificate
+makanan halal terdekat please,ask_nearby
+jam berapa buka? please,ask_opening_hours
+Hai,greeting
+ada rekomendasi makanan halal?,cari_rekomendasi
+tempat halal paling dekat,ask_nearby
+Apakah bersertifikat halal?,ask_certificate
+berapa harganya? please,ask_price
+Tunjukkan sertifikat halal,ask_certificate
+bisa rekomendasi restoran halal??,cari_rekomendasi
+tunjukkan sertifikat halal please,ask_certificate
+apakah ada sertifikat halal?,ask_certificate
+hai,greeting
+Apakah mahal?,ask_price
+tempat halal paling dekat,ask_nearby
+"hey, saya suka rasanya",feedback_positive
+"hey, tampilkan hidangan halal",tanya_menu
+Apakah bersertifikat halal?,ask_certificate
+"hey, jam berapa buka?",ask_opening_hours
+tampilkan hidangan halal?,tanya_menu
+makanan halal terlalu asin?,complaint
+"saya vegetarian, ada pilihan halal??",dietary_preference
+Ada rekomendasi makanan halal?,cari_rekomendasi
+makasih atas bantuannya please,terima_kasih
+kasih saran tempat makan halal please,cari_rekomendasi
+selamat tinggal,goodbye
+berapa harganya??,ask_price
+kapan mereka tutup??,ask_opening_hours
+"hey, selamat tinggal",goodbye
+cari restoran halal dekat sini,ask_nearby
+mereka menyajikan makanan apa?,tanya_menu
+Saya suka rasanya,feedback_positive
+makanannya enak dan halal?,feedback_positive
+Makanan halal terdekat,ask_nearby
+saya tidak suka makanannya,complaint
+menu apa saja?,tanya_menu
+apakah ada sertifikat halal??,ask_certificate
+apakah ada sertifikat halal??,ask_certificate
+"hey, jam berapa buka?",ask_opening_hours
+Buka jam berapa?,ask_opening_hours
+Jam operasionalnya kapan?,ask_opening_hours
+Tutup jam berapa?,ask_opening_hours
+Kapan jam bukanya?,ask_opening_hours
+Sampai jam berapa bukanya?,ask_opening_hours
+Jadwal buka hari ini?,ask_opening_hours
+Hari Minggu buka gak?,ask_opening_hours
+Kalau hari libur buka?,ask_opening_hours
+Jam berapa kalian buka?,ask_opening_hours
+Jam berapa kalian tutup?,ask_opening_hours
+Buka dari jam berapa sampai jam berapa?,ask_opening_hours
+Info jam buka dong.,ask_opening_hours
+Apakah sekarang masih buka?,ask_opening_hours
+Sudah buka belum?,ask_opening_hours
+Besok buka jam berapa?,ask_opening_hours
+Jumat malam buka sampai jam berapa?,ask_opening_hours
+Jam layanan pelanggan?,ask_opening_hours
+Waktu operasionalnya gimana?,ask_opening_hours
+Kalau mau datang jam 7 malam masih bisa?,ask_opening_hours
+Tolong info jam operasional.,ask_opening_hours
+Buka setiap hari?,ask_opening_hours
+Ada istirahat siang?,ask_opening_hours
+Jam istirahatnya kapan?,ask_opening_hours
+Last order jam berapa?,ask_opening_hours
+Apakah 24 jam?,ask_opening_hours
+Sabtu buka?,ask_opening_hours
+Apakah sudah halal MUI?,ask_certificate
+Ada sertifikat halalnya?,ask_certificate
+Halal gak?,ask_certificate
+Sudah tersertifikasi halal?,ask_certificate
+Bisa lihat sertifikat halalnya?,ask_certificate
+Jamin halal?,ask_certificate
+Ini halal kan?,ask_certificate
+Sertifikasi halalnya dari mana?,ask_certificate
+Nomor sertifikat halalnya berapa?,ask_certificate
+Apakah bahan-bahannya halal?,ask_certificate
+Proses masaknya halal?,ask_certificate
+Sudah ada logo halal?,ask_certificate
+Bagaimana saya bisa yakin ini halal?,ask_certificate
+Punya sertifikasi dari MUI?,ask_certificate
+Terjamin kehalalannya?,ask_certificate
+Apakah ini restoran halal?,ask_certificate
+Dagingnya halal?,ask_certificate
+Ayamnya sembelih sesuai syariat?,ask_certificate
+Ada jaminan halal?,ask_certificate
+Sertifikatnya masih berlaku?,ask_certificate
+Kapan dapat sertifikat halalnya?,ask_certificate
+Gimana status halalnya?,ask_certificate
+Tolong konfirmasi kehalalannya.,ask_certificate
+Semua menunya halal?,ask_certificate
+Apakah dapurnya halal?,ask_certificate
+Makanannya enak banget!,feedback_positive
+Pelayanannya bagus.,feedback_positive
+Saya suka tempatnya.,feedback_positive
+Rekomended banget.,feedback_positive
+Pasti balik lagi.,feedback_positive
+Terima kasih enak sekali.,feedback_positive
+Keren!,feedback_positive
+Mantap.,feedback_positive
+Sangat memuaskan.,feedback_positive
+Tempatnya nyaman.,feedback_positive
+Harganya pas di kantong.,feedback_positive
+Porsinya banyak.,feedback_positive
+Rasanya juara.,feedback_positive
+Good job!,feedback_positive
+Semuanya sempurna.,feedback_positive
+Saya puas.,feedback_positive
+Luar biasa.,feedback_positive
+Harganya berapa?,ask_price
+Berapaan harganya?,ask_price
+Daftar harganya mana?,ask_price
+Price list-nya dong.,ask_price
+Menu ini harganya berapa?,ask_price
+Kira-kira habis berapa untuk dua orang?,ask_price
+Ada menu yang di bawah 50 ribu?,ask_price
+Berapa totalnya?,ask_price
+Kisarannya berapa?,ask_price
+Boleh tahu harganya?,ask_price
+Info harga.,ask_price
+Berapa harga paket ini?,ask_price
+Apakah sudah termasuk pajak?,ask_price
+Mahal gak?,ask_price
+Ada biaya tambahan?,ask_price
+Harganya berapaan ya?,ask_price
+Ada apa aja di sekitarnya?,ask_nearby
+Dekat sini ada apa?,ask_nearby
+"Kalau dari sini, tempat menarik terdekat apa?",ask_nearby
+Ada masjid dekat sini?,ask_nearby
+Cari ATM terdekat.,ask_nearby
+Hotel terdekat di mana?,ask_nearby
+Di sekitar sini ada tempat parkir?,ask_nearby
+Ada minimarket dekat sini?,ask_nearby
+Tempat ngopi terdekat?,ask_nearby
+Taman terdekat di mana?,ask_nearby
+Rekomendasi tempat di sekitar sini.,ask_nearby
+Stasiun terdekat apa?,ask_nearby
+Di sekitar sini aman?,ask_nearby
+Ada apa yang bisa dikunjungi di dekat sini?,ask_nearby
+Dekat sini ada apa yang seru?,ask_nearby
+Ada menu vegetarian?,dietary_preference
+Bisa request tanpa MSG?,dietary_preference
+Saya alergi udang.,dietary_preference
+Ada pilihan bebas gluten?,dietary_preference
+Bisa dibuat tidak pedas?,dietary_preference
+Ada menu untuk vegan?,dietary_preference
+Gulanya bisa dikurangi?,dietary_preference
+Ada menu rendah kalori?,dietary_preference
+Bisa tanpa bawang?,dietary_preference
+Saya tidak bisa makan seafood.,dietary_preference
+Ada pilihan yang lebih sehat?,dietary_preference
+Bisa minta extra pedas?,dietary_preference
+Ini mengandung kacang?,dietary_preference
+Ada menu buat anak-anak?,dietary_preference
+"Oke, terima kasih.",goodbye
+Sudah cukup.,goodbye
+Sampai jumpa.,goodbye
+Bye.,goodbye
+Selamat tinggal.,goodbye
+Sampai ketemu lagi.,goodbye
+"Oke, itu saja.",goodbye
+Terima kasih atas informasinya.,goodbye
+Dah.,goodbye
+Saya keluar dulu.,goodbye
+Sesi selesai.,goodbye
+Cukup sekian.,goodbye
+Lokasinya di mana?,tanya_lokasi
+Alamatnya di mana?,tanya_lokasi
+Gmaps-nya dong.,tanya_lokasi
+Di jalan apa?,tanya_lokasi
+Tolong share loc.,tanya_lokasi
+Bagaimana cara ke sana?,tanya_lokasi
+Patokannya apa?,tanya_lokasi
+Daerah mana itu?,tanya_lokasi
+Di mana saya bisa menemukan tempat ini?,tanya_lokasi
+Kasih tau alamatnya.,tanya_lokasi
+Makanannya terlalu asin.,complaint
+Pelayanannya lama.,complaint
+Saya tidak puas.,complaint
+Pesanan saya salah.,complaint
+Tempatnya kotor.,complaint
+Kenapa lama sekali?,complaint
+Saya mau komplain.,complaint
+Ini kok dingin makanannya?,complaint
+Ada rambut di makanan saya.,complaint
+Saya kecewa.,complaint
+Lokasinya di mana?,tanya_lokasi
+Alamatnya di mana?,tanya_lokasi
+Gmaps-nya dong.,tanya_lokasi
+Ancer-ancernya apa?,tanya_lokasi
+Di jalan apa?,tanya_lokasi
+Tolong share loc.,tanya_lokasi
+Bagaimana cara ke sana?,tanya_lokasi
+Patokannya apa?,tanya_lokasi
+Daerah mana itu?,tanya_lokasi
+Di mana saya bisa menemukan tempat ini?,tanya_lokasi
+Kasih tau alamatnya.,tanya_lokasi
+Di mana letaknya?,tanya_lokasi
+Posisinya di sebelah mana?,tanya_lokasi
+Tolong kirim peta lokasinya,tanya_lokasi
+Itu di kota mana ya?,tanya_lokasi
+Kirim alamat lengkapnya,tanya_lokasi
+Apakah jauh dari pusat kota?,tanya_lokasi
+Di gedung apa tempatnya?,tanya_lokasi
+Lantai berapa?,tanya_lokasi
+Bagaimana rute menuju ke sana?,tanya_lokasi
+Apakah ada cabang lain?,tanya_lokasi
+Di mana cabang terdekat?,tanya_lokasi
+Tunjukkan di peta,tanya_lokasi
+Alamat detailnya dong,tanya_lokasi
+Di area mana?,tanya_lokasi
+Kalau dari stasiun ke arah mana?,tanya_lokasi
+Dekat apa tempatnya?,tanya_lokasi
+Bisa diakses dengan mobil?,tanya_lokasi
+Tolong petunjuk arah,tanya_lokasi
+Berada di mana lokasinya?,tanya_lokasi
+Share location via WhatsApp bisa?,tanya_lokasi
+Info alamat dong,tanya_lokasi
+Tempatnya di mana sih?,tanya_lokasi
+Gedungnya yang mana ya?,tanya_lokasi
+Letak persisnya di mana?,tanya_lokasi
+Apakah ada di Google Maps?,tanya_lokasi
+Ketik di Maps apa?,tanya_lokasi
+Alamatnya dong,tanya_lokasi
+Dimana lokasinya,tanya_lokasi
+Tempatnya dimana,tanya_lokasi
+Tolong kasih tau alamatnya,tanya_lokasi
+Dimana tempatnya,tanya_lokasi
+Alamat lengkapnya,tanya_lokasi
+Lokasi persisnya dimana?,tanya_lokasi
+Gimana cara ke tempat itu?,tanya_lokasi
+Itu di sebelah mana?,tanya_lokasi
+Kirim lokasi,tanya_lokasi
+Tempatnya ada di mana?,tanya_lokasi
+Bisa tolong share lokasinya?,tanya_lokasi
+Letak restorannya di mana?,tanya_lokasi
+Tunjukkan alamatnya,tanya_lokasi
+Tolong beritahu lokasinya,tanya_lokasi
+Apakah ada petunjuk jalan?,tanya_lokasi
+Jalan menuju ke sana lewat mana?,tanya_lokasi
+Apakah lokasinya mudah ditemukan?,tanya_lokasi
+Di distrik mana?,tanya_lokasi
+Di kecamatan apa?,tanya_lokasi
+Apakah di dalam mal?,tanya_lokasi
+Bagaimana saya bisa sampai di sana?,tanya_lokasi
+Tolong info rutenya,tanya_lokasi
+Di mana alamat restoran itu?,tanya_lokasi
+Kasih ancer-ancer,tanya_lokasi
+Di jalan apa nomor berapa?,tanya_lokasi
+Tolong alamatnya,tanya_lokasi
+Alamat,tanya_lokasi
+Lokasi,tanya_lokasi
+Tempatnya?,tanya_lokasi
+Di mana?,tanya_lokasi
+Ke sana lewat mana?,tanya_lokasi
+Makanannya enak banget!,feedback_positive
+Pelayanannya bagus.,feedback_positive
+Saya suka tempatnya.,feedback_positive
+Rekomended banget.,feedback_positive
+Pasti balik lagi.,feedback_positive
+"Terima kasih, enak sekali.",feedback_positive
+Keren!,feedback_positive
+Mantap.,feedback_positive
+Sangat memuaskan.,feedback_positive
+Tempatnya nyaman.,feedback_positive
+Harganya pas di kantong.,feedback_positive
+Porsinya banyak.,feedback_positive
+Rasanya juara.,feedback_positive
+Good job!,feedback_positive
+Semuanya sempurna.,feedback_positive
+Saya puas.,feedback_positive
+Luar biasa.,feedback_positive
+Pelayanannya cepat dan ramah,feedback_positive
+Saya sangat terkesan,feedback_positive
+Tidak mengecewakan,feedback_positive
+Nilai 10/10,feedback_positive
+Sangat direkomendasikan,feedback_positive
+Suasananya asik,feedback_positive
+Minumannya segar,feedback_positive
+Benar-benar lezat,feedback_positive
+Pengalaman yang menyenangkan,feedback_positive
+Saya akan mengajak teman ke sini,feedback_positive
+Terbaik di kota ini,feedback_positive
+Sangat enak,feedback_positive
+Saya suka sekali,feedback_positive
+"Wah, enak banget",feedback_positive
+Makanannya mantap jiwa,feedback_positive
+Tempatnya bersih,feedback_positive
+Stafnya sangat membantu,feedback_positive
+Sambalnya juara,feedback_positive
+Semuanya fresh,feedback_positive
+Tidak ada duanya,feedback_positive
+Kualitasnya premium,feedback_positive
+Penyajiannya menarik,feedback_positive
+Saya suka dengan suasananya,feedback_positive
+Top markotop,feedback_positive
+Sangat berkesan,feedback_positive
+Pertahankan kualitasnya,feedback_positive
+Hebat!,feedback_positive
+Saya menikmati makanannya,feedback_positive
+Sangat baik,feedback_positive
+Bagus sekali,feedback_positive
+Sempurna,feedback_positive
+Memuaskan,feedback_positive
+Harganya berapa?,ask_price
+Berapaan harganya?,ask_price
+Daftar harganya mana?,ask_price
+Price list-nya dong.,ask_price
+Menu ini harganya berapa?,ask_price
+Kira-kira habis berapa untuk dua orang?,ask_price
+Ada menu yang di bawah 50 ribu?,ask_price
+Berapa totalnya?,ask_price
+Kisarannya berapa?,ask_price
+Boleh tahu harganya?,ask_price
+Info harga.,ask_price
+Berapa harga paket ini?,ask_price
+Apakah sudah termasuk pajak?,ask_price
+Mahal gak?,ask_price
+Ada biaya tambahan?,ask_price
+Harganya berapaan ya?,ask_price
+Tolong info harganya,ask_price
+Berapa harga per porsi?,ask_price
+Totalnya jadi berapa?,ask_price
+Apakah ada diskon?,ask_price
+Bisa lihat menu dan harganya?,ask_price
+Harga untuk menu anak berapa?,ask_price
+Berapa yang harus saya bayar?,ask_price
+Rentang harganya dari berapa sampai berapa?,ask_price
+Apakah harganya terjangkau?,ask_price
+Harganya nett atau ada service charge?,ask_price
+Berapa harga minuman?,ask_price
+Harga dessertnya berapa?,ask_price
+Satu porsi harganya berapa?,ask_price
+Cek harga,ask_price
+Berapa?,ask_price
+Harganya?,ask_price
+Berapaan?,ask_price
+Total semua berapa?,ask_price
+Berapa biaya makan di sini?,ask_price
+Apakah ada promo?,ask_price
+Info price list,ask_price
+Harga makanan di sini berapa?,ask_price
+Harganya berapa untuk item ini?,ask_price
+Tolong rincian harganya,ask_price
+Berapa biaya untuk semua ini?,ask_price
+Apakah harga di menu sudah final?,ask_price
+Harga pastanya berapa?,ask_price
+Minumannya mulai dari harga berapa?,ask_price
+Ada paket hemat?,ask_price
+Berapa harga makanan penutup?,ask_price
+Harga makanannya berapaan?,ask_price
+Tolong cek total tagihan saya,ask_price
+Ada menu paket yang lebih murah?,ask_price
+Ada apa aja di sekitarnya?,ask_nearby
+Dekat sini ada apa?,ask_nearby
+"Kalau dari sini, tempat menarik terdekat apa?",ask_nearby
+Ada masjid dekat sini?,ask_nearby
+Cari ATM terdekat.,ask_nearby
+Hotel terdekat di mana?,ask_nearby
+Di sekitar sini ada tempat parkir?,ask_nearby
+Ada minimarket dekat sini?,ask_nearby
+Tempat ngopi terdekat?,ask_nearby
+Taman terdekat di mana?,ask_nearby
+Rekomendasi tempat di sekitar sini.,ask_nearby
+Stasiun terdekat apa?,ask_nearby
+Di sekitar sini aman?,ask_nearby
+Ada apa yang bisa dikunjungi di dekat sini?,ask_nearby
+Dekat sini ada apa yang seru?,ask_nearby
+Cari pom bensin terdekat,ask_nearby
+Apotek terdekat di mana?,ask_nearby
+Di sekitar sini ada supermarket?,ask_nearby
+Terminal bus terdekat?,ask_nearby
+Ada toko oleh-oleh dekat sini?,ask_nearby
+Tempat ibadah terdekat?,ask_nearby
+Rumah sakit terdekat dari sini?,ask_nearby
+Adakah halte bus di dekat sini?,ask_nearby
+Tempat wisata terdekat apa?,ask_nearby
+Di sekitar sini ada apa saja?,ask_nearby
+Tolong carikan ATM,ask_nearby
+Di mana saya bisa parkir?,ask_nearby
+Kalau mau ke toilet umum di mana?,ask_nearby
+Ada tempat bermain anak di sekitar sini?,ask_nearby
+Mall terdekat apa ya?,ask_nearby
+Bank terdekat di mana?,ask_nearby
+Info dong sekitar sini ada apa,ask_nearby
+Tolong info tempat penting di sekitar sini,ask_nearby
+Tempat apa yang bagus di dekat sini?,ask_nearby
+Objek wisata terdekat?,ask_nearby
+Apa yang menarik di sekitar lokasi ini?,ask_nearby
+Sekitarnya ada fasilitas apa saja?,ask_nearby
+Bisa jalan kaki ke mana dari sini?,ask_nearby
+Info dong tempat terdekat,ask_nearby
+Apakah ada penginapan di dekat sini?,ask_nearby
+Tempat nongkrong terdekat?,ask_nearby
+Di mana toko buku terdekat?,ask_nearby
+Cari bengkel terdekat,ask_nearby
+Ada laundry dekat sini?,ask_nearby
+Di mana saya bisa beli pulsa?,ask_nearby
+Warung terdekat di mana?,ask_nearby
+Akses transportasi umum terdekat?,ask_nearby
+Tempat fotokopi terdekat?,ask_nearby
+Ada menu vegetarian?,dietary_preference
+Bisa request tanpa MSG?,dietary_preference
+Saya alergi udang.,dietary_preference
+Ada pilihan bebas gluten?,dietary_preference
+Bisa dibuat tidak pedas?,dietary_preference
+Ada menu untuk vegan?,dietary_preference
+Gulanya bisa dikurangi?,dietary_preference
+Ada menu rendah kalori?,dietary_preference
+Bisa tanpa bawang?,dietary_preference
+Saya tidak bisa makan seafood.,dietary_preference
+Ada pilihan yang lebih sehat?,dietary_preference
+Bisa minta extra pedas?,dietary_preference
+Ini mengandung kacang?,dietary_preference
+Ada menu buat anak-anak?,dietary_preference
+Bisa request tanpa susu?,dietary_preference
+Saya alergi telur,dietary_preference
+Apakah ini mengandung dairy product?,dietary_preference
+Tolong jangan pakai micin,dietary_preference
+Bisa minta versi tidak pedas sama sekali?,dietary_preference
+Ada opsi rendah garam?,dietary_preference
+Apakah ada makanan untuk penderita diabetes?,dietary_preference
+Saya tidak makan daging,dietary_preference
+Tolong buatkan tanpa cabai,dietary_preference
+Bisa request less sugar?,dietary_preference
+Apakah ini digoreng dengan minyak kelapa?,dietary_preference
+Saya punya alergi kacang tanah,dietary_preference
+Ada menu non-susu?,dietary_preference
+Tolong jangan terlalu manis,dietary_preference
+Bisa request tanpa pengawet?,dietary_preference
+Ada pilihan makanan organik?,dietary_preference
+Tolong jangan pakai bawang putih,dietary_preference
+Ada menu rendah lemak?,dietary_preference
+Bisa request tanpa keju?,dietary_preference
+Saya tidak bisa makan makanan pedas,dietary_preference
+Menu ini aman untuk ibu hamil?,dietary_preference
+Bisa dibuat tanpa garam?,dietary_preference
+Ada menu untuk balita?,dietary_preference
+Tolong jangan pakai santan,dietary_preference
+Adakah pilihan bebas gula?,dietary_preference
+Bisa minta tambahan sayur?,dietary_preference
+"Saya lagi diet, ada saran menu?",dietary_preference
+Apakah menunya mengandung babi?,dietary_preference
+Tolong jangan pakai minyak banyak,dietary_preference
+Bisa request tingkat kepedasannya?,dietary_preference
+Ini ada alkoholnya?,dietary_preference
+Tolong pastikan tidak ada udang di makanan saya,dietary_preference
+"Saya vegetarian, ada menu apa?",dietary_preference
+Bisa minta yang original tanpa modifikasi?,dietary_preference
+Apakah ada opsi makanan yang direbus?,dietary_preference
+"Oke, terima kasih.",goodbye
+Sudah cukup.,goodbye
+Sampai jumpa.,goodbye
+Bye.,goodbye
+Selamat tinggal.,goodbye
+Sampai ketemu lagi.,goodbye
+"Oke, itu saja.",goodbye
+Terima kasih atas informasinya.,goodbye
+Dah.,goodbye
+Saya keluar dulu.,goodbye
+Sesi selesai.,goodbye
+Cukup sekian.,goodbye
+"Baik, sudah jelas.",goodbye
+Terima kasih sampai jumpa,goodbye
+"Oke, bye bye",goodbye
+Sampai nanti,goodbye
+Oke saya pamit,goodbye
+Sudah tidak ada pertanyaan lagi,goodbye
+Saya akhiri percakapan ini,goodbye
+"Ok, thanks",goodbye
+Sip makasih,goodbye
+Baiklah,goodbye
+"Oke, sudah",goodbye
+Tidak ada lagi,goodbye
+Itu saja dari saya,goodbye
+"Terima kasih, selamat malam",goodbye
+"Selamat pagi, terima kasih",goodbye
+Selamat siang,goodbye
+"Oke, saya mengerti",goodbye
+"Baik, terima kasih banyak",goodbye
+Sudah selesai,goodbye
+Saya pergi dulu,goodbye
+Sampai jumpa lagi ya,goodbye
+Makasih infonya,goodbye
+Bye for now,goodbye
+Saya log out,goodbye
+Terima kasih atas waktunya,goodbye
+Nanti saya kembali lagi,goodbye
+Sampai jumpa besok,goodbye
+Oke noted,goodbye
+Sudah cukup informasinya,goodbye
+Saya rasa sudah cukup,goodbye
+Oke akan saya ingat,goodbye
+Terima kasih atas bantuannya,goodbye
+Baik saya akan tutup,goodbye
+Sampai jumpa di lain waktu,goodbye
+Terima kasih kembali,goodbye
+Oke saya tutup,goodbye
+Sampai bertemu kembali,goodbye
+Makanannya terlalu asin.,complaint
+Pelayanannya lama.,complaint
+Saya tidak puas.,complaint
+Pesanan saya salah.,complaint
+Tempatnya kotor.,complaint
+Kenapa lama sekali?,complaint
+Saya mau komplain.,complaint
+Ini kok dingin makanannya?,complaint
+Ada rambut di makanan saya.,complaint
+Saya kecewa.,complaint
+Minumannya tumpah,complaint
+Stafnya tidak ramah,complaint
+Harganya tidak sesuai di menu,complaint
+Saya sudah menunggu lebih dari 30 menit,complaint
+Toiletnya kotor sekali,complaint
+AC nya tidak dingin,complaint
+Wifinya mati,complaint
+Musik terlalu keras,complaint
+Dagingnya alot,complaint
+Sayurnya layu,complaint
+Rasanya hambar,complaint
+Pesanannya kurang satu,complaint
+Ini bukan yang saya pesan,complaint
+Kenapa tagihannya lebih mahal?,complaint
+Mejanya lengket,complaint
+Saya minta ganti rugi,complaint
+Saya ingin bicara dengan manajer,complaint
+Sendoknya kotor,complaint
+Ada serangga di makanan saya,complaint
+Pelayanannya sangat lambat,complaint
+Parkirnya susah,complaint
+Suasananya berisik,complaint
+Porsinya terlalu sedikit,complaint
+Minumannya terlalu manis,complaint
+Saya tidak akan kembali lagi,complaint
+Ini pengalaman terburuk,complaint
+Tolong perbaiki layanannya,complaint
+Kenapa tidak ada kembalian?,complaint
+Saya alergi dan pesanan saya salah,complaint
+Tidak ada tisu di meja,complaint
+Saya sudah panggil pelayan dari tadi,complaint
+Kenapa pesanan saya belum datang juga?,complaint
+Ini sudah basi,complaint
+Saya merasa ditipu,complaint
+Sangat tidak profesional,complaint
+Tolong kembalikan uang saya,complaint
+Saya akan memberikan ulasan buruk,complaint
+Sangat tidak higienis,complaint
+Ratingnya berapa?,tanya_rating
+Berapa bintangnya?,tanya_rating
+Ulasannya gimana?,tanya_rating
+Reviewnya bagus gak?,tanya_rating
+Skornya berapa?,tanya_rating
+Dapat bintang berapa?,tanya_rating
+Orang-orang kasih nilai berapa?,tanya_rating
+Feedback dari customer lain gimana?,tanya_rating
+Apakah ratingnya tinggi?,tanya_rating
+Bisa lihat ratingnya?,tanya_rating
+Rata-rata ratingnya berapa?,tanya_rating
+Berapa skor di Google Maps?,tanya_rating
+Testimoninya gimana?,tanya_rating
+Apa kata pengunjung lain?,tanya_rating
+Ulasan pengunjungnya positif?,tanya_rating
+Cek rating dong.,tanya_rating
+Info ratingnya.,tanya_rating
+Berapa nilai yang didapat?,tanya_rating
+Tolong kasih tau ratingnya.,tanya_rating
+Bintangnya berapa ya?,tanya_rating
+Apakah banyak yang suka?,tanya_rating
+Gimana review orang-orang?,tanya_rating
+Penilaiannya gimana?,tanya_rating
+Ada ulasan negatif?,tanya_rating
+Ratingnya di atas 4?,tanya_rating
+Komen orang-orang gimana?,tanya_rating
+Berapa bintang rata-ratanya?,tanya_rating
+Lihat ulasan.,tanya_rating
+Tunjukkan review.,tanya_rating
+Bagaimana penilaiannya?,tanya_rating
+Dapat skor berapa dari pengunjung?,tanya_rating
+Apakah tempat ini direkomendasikan?,tanya_rating
+Berapa rating di aplikasi ojek online?,tanya_rating
+Cek ulasannya dong.,tanya_rating
+Apakah reviewnya meyakinkan?,tanya_rating
+Tolong info ulasannya.,tanya_rating
+Gimana testimoni pelanggan?,tanya_rating
+Ratingnya bagus?,tanya_rating
+"Secara umum, ratingnya berapa?",tanya_rating
+Banyak yang kasih bintang 5?,tanya_rating
+Rata-rata dapat bintang berapa?,tanya_rating
+Bagaimana tanggapan pengunjung?,tanya_rating
+Lihat skor penilaiannya.,tanya_rating
+Apakah ada keluhan dari pengunjung?,tanya_rating
+Gimana pandangan orang lain tentang tempat ini?,tanya_rating
+Ratingnya memuaskan?,tanya_rating
+Berapa nilai rata-ratanya?,tanya_rating
+Cek review terbarunya dong.,tanya_rating
+Apakah banyak yang merekomendasikan?,tanya_rating
+Overall ratingnya gimana?,tanya_rating
